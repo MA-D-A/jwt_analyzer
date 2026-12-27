@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+wordlist_hints.md
+learn/
